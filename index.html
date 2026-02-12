@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  نونيييييييي ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Cookie&family=Great+Vibes&family=Parisienne&family=Satisfy&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #fff9fb 0%, #f9e6ff 35%, #e6f7ff 70%, #ffffff 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Dancing Script', cursive;
+            overflow-x: hidden;
+            position: relative;
+            padding: 20px;
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(255, 182, 193, 0.15) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(173, 216, 230, 0.15) 0%, transparent 20%),
+                radial-gradient(circle at 30% 70%, rgba(255, 228, 225, 0.2) 0%, transparent 25%),
+                radial-gradient(circle at 70% 30%, rgba(221, 160, 221, 0.15) 0%, transparent 25%);
+            z-index: -2;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 35px;
+            box-shadow: 0 15px 50px rgba(255, 105, 180, 0.35);
+            padding: 40px;
+            position: relative;
+            z-index: 10;
+            border: 8px solid #ffffff;
+            box-shadow: 
+                0 0 25px rgba(255, 182, 193, 0.6),
+                inset 0 0 20px rgba(255, 240, 245, 0.8);
+            margin: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 5.5rem;
+            color: #ff6b9d;
+            text-shadow: 3px 3px 0 rgba(255, 182, 193, 0.7);
+            letter-spacing: 3px;
+            margin: 15px 0;
+            position: relative;
+            z-index: 5;
+        }
+        
+        .header h1::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 220px;
+            height: 4px;
+            background: linear-gradient(to right, transparent, #ffb6c1, #4da6ff, #ffb6c1, transparent);
+            border-radius: 2px;
+        }
+        
+        .message-box {
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 25px;
+            padding: 45px;
+            box-shadow: 
+                0 10px 30px rgba(0, 0, 0, 0.08),
+                inset 0 0 15px rgba(255, 182, 193, 0.15);
+            border: 4px dashed rgba(255, 105, 180, 0.3);
+            position: relative;
+            line-height: 2.1;
+            font-size: 2.1rem;
+            color: #5a4a42;
+            font-family: 'Parisienne', cursive;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+        
+        .message-box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 15% 30%, rgba(255, 182, 193, 0.08) 0%, transparent 25%),
+                radial-gradient(circle at 85% 70%, rgba(173, 216, 230, 0.1) 0%, transparent 30%);
+            z-index: -1;
+        }
+        
+        .decoration {
+            position: absolute;
+            z-index: 5;
+        }
+        
+        .heart {
+            color: #ff6b9d;
+            font-size: 1.8rem;
+            animation: float 8s infinite ease-in-out;
+        }
+        
+        .star {
+            color: #ffd700;
+            font-size: 1.5rem;
+            animation: twinkle 6s infinite ease-in-out;
+        }
+        
+        .butterfly {
+            color: #4da6ff;
+            font-size: 2rem;
+            animation: flutter 10s infinite ease-in-out;
+        }
+        
+        .kitty-icon {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 80px;
+            opacity: 0.85;
+            animation: bounce 4s infinite;
+            z-index: 100;
+            filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.2));
+        }
+        
+        .ribbon {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 45px;
+            background: linear-gradient(to bottom, #ff9e9e, #ff6b9d);
+            border-radius: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: 'Cookie', cursive;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            z-index: 20;
+            letter-spacing: 2px;
+        }
+        
+        .ribbon::before, .ribbon::after {
+            content: "";
+            position: absolute;
+            width: 30px;
+            height: 15px;
+            background: #ff6b9d;
+            bottom: -8px;
+            border-radius: 50%;
+        }
+        
+        .ribbon::before {
+            left: -15px;
+            transform: rotate(-45deg);
+        }
+        
+        .ribbon::after {
+            right: -15px;
+            transform: rotate(45deg);
+        }
+        
+        .music-note {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            font-size: 2.5rem;
+            color: #4da6ff;
+            animation: pulse 2s infinite;
+            z-index: 100;
+            opacity: 0.8;
+            text-shadow: 0 0 10px rgba(77, 166, 255, 0.7);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-family: 'Satisfy', cursive;
+            font-size: 2.2rem;
+            color: #ff6b9d;
+            letter-spacing: 2px;
+        }
+        
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(5deg); }
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.7; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        
+        @keyframes flutter {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-10px) rotate(-10deg); }
+            50% { transform: translateY(-20px) rotate(0deg); }
+            75% { transform: translateY(-10px) rotate(10deg); }
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.7; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.7; }
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+                border-radius: 25px;
+                margin: 15px;
+            }
+            
+            .header h1 {
+                font-size: 4rem;
+            }
+            
+            .message-box {
+                padding: 30px;
+                font-size: 1.8rem;
+                min-height: 400px;
+            }
+            
+            .kitty-icon {
+                width: 60px;
+                bottom: 15px;
+                right: 15px;
+            }
+            
+            .ribbon {
+                font-size: 1.5rem;
+                width: 180px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 20px;
+                border-radius: 20px;
+            }
+            
+            .header h1 {
+                font-size: 3.2rem;
+            }
+            
+            .message-box {
+                padding: 25px;
+                font-size: 1.6rem;
+                min-height: 350px;
+            }
+            
+            .kitty-icon {
+                width: 50px;
+            }
+            
+            .music-note {
+                font-size: 2rem;
+                bottom: 15px;
+                left: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="ribbon">هابييي فلانتاين داي نونييي</div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>نونييييييييي</h1>
+        </div>
+        
+        <div class="message-box">
+            <div>
+               نونييييي يعيونيييي يحبيبي اناا ياللي فاكره ان ده بس الهديه هععع لا لا دنا جيبك هنا عشان اقولك انك اغلي و احلي و اجمل ما ليا و دايما ما هفضل احبك و ادنط و اعشقك ولا هيملي عيني غيرك مين ما كان ولا هيكون هتفضلي انتي اغلي و جمال و احلي نوني دايما دايما بتسمعيني و بتفهميني وبتحتويني فكل اوقاتي زعلان متعصب متدايق و اي وقت عمرك مسبتيني لوحدي و عمرك محسستيني اني صعب او وحش دايما مخليه حياتي حلوه و مبوط بيكي و دايما بدعي نتجوز بسرعه لاني عمري ما هقدر اعيش من غير العنين دول ولا القلب دع ولا الروح ده اللي ادت لجياتي رةوح من اول و جديد يعني شوفب لو قعدت اقول من هنا لبكرا انتي قد ايه حله ة جميله مش هخلص لاني بجددد بدمنكك يروحيييييي و بيكفي لحد هنا عشان انا دمعت كتير اوي من كتر الفرحه و انا بجهز الرساله ده و مبسوط اويييو بحب ابسطك اويييو بدمنك اويي اويييي يروحييييييي ولا اقولك لا لا ما بيكفيييي و احب اقولك اني دايما هنا عشانك فكل الاوفات و عمري مهسيبك لوحدك مهما حصل ولا هحسسك انك تايهه ولا هسيبك حتي تحسي ب ي حاجه وحشه هفضل دايما ضهر وسند ليكي يروحي انا و مش هسيبك مهما حصل و مهما يحصل ياغلي و اجمل واحلي ما ليا انا يحايتي كلها يعيوني كلها يروحييي اناااا  بحبك يكوتي موتي انتي ينونيييي بحبك ينونيييييييي
+            </div>
+            
+            <!-- Decorative elements inside the message box -->
+            <div class="decoration" style="top: 20px; left: 30px;"><div class="heart">♥</div></div>
+            <div class="decoration" style="top: 60px; right: 40px;"><div class="star">★</div></div>
+            <div class="decoration" style="bottom: 40px; left: 50px;"><div class="butterfly">❦</div></div>
+            <div class="decoration" style="bottom: 70px; right: 60px;"><div class="heart">♡</div></div>
+            <div class="decoration" style="top: 100px; left: 100px;"><div class="star">✧</div></div>
+            <div class="decoration" style="bottom: 100px; right: 100px;"><div class="butterfly">❃</div></div>
+        </div>
+        
+        <div class="footer">
+            هنخاف سوا.. ❤
+        </div>
+    </div>
+    
+    <!-- Hello Kitty decoration -->
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='80' r='50' fill='%23ffb6c1'/%3E%3Ccircle cx='75' cy='70' r='10' fill='%23000'/%3E%3Ccircle cx='125' cy='70' r='10' fill='%23000'/%3E%3Cpath d='M 85 95 Q 100 110 115 95' stroke='%23000' stroke-width='5' fill='none'/%3E%3Ccircle cx='100' cy='140' r='40' fill='%23ffb6c1'/%3E%3Ccircle cx='100' cy='140' r='30' fill='%23ff69b4'/%3E%3C/svg%3E" alt="Hello Kitty" class="kitty-icon">
+    
+    <!-- Music note indicator -->
+    <div class="music-note">♪</div>
+    
+    <!-- Background music -->
+    <audio autoplay loop>
+        <source src="D:\projects\renada 2025_12_31\np2\WhatsApp-Video-2026-02-12-at-11.07.39-PM.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <script>
+        // Create floating decorative elements
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.container');
+            const decorations = ['♥', '★', '❦', '♡', '✧', '❃', '❀', '❁'];
+            const colors = ['#ff6b9d', '#4da6ff', '#ffd700', '#9370db', '#ff9e9e'];
+            
+            // Create floating elements
+            for (let i = 0; i < 25; i++) {
+                const element = document.createElement('div');
+                element.className = 'decoration';
+                element.innerHTML = decorations[Math.floor(Math.random() * decorations.length)];
+                
+                // Random position around the container
+                const posX = Math.random() * 100;
+                const posY = Math.random() * 100;
+                const size = 15 + Math.random() * 25;
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                
+                element.style.left = posX + '%';
+                element.style.top = posY + '%';
+                element.style.fontSize = size + 'px';
+                element.style.color = color;
+                element.style.opacity = '0.7';
+                element.style.zIndex = '1';
+                element.style.pointerEvents = 'none';
+                element.style.animationDuration = (8 + Math.random() * 10) + 's';
+                
+                // Random animation delay
+                element.style.animationDelay = (Math.random() * 5) + 's';
+                
+                // Random animation type
+                const animations = ['float', 'twinkle', 'flutter'];
+                element.style.animationName = animations[Math.floor(Math.random() * animations.length)];
+                
+                document.body.appendChild(element);
+            }
+            
+            // Audio autoplay workaround for browsers that block autoplay
+            const audio = document.querySelector('audio');
+            audio.volume = 0.3; // Lower volume for pleasant background music
+            
+            // Attempt to play audio on user interaction if autoplay fails
+            document.body.addEventListener('click', function() {
+                audio.play().catch(e => console.log("Autoplay prevented:", e));
+            }, {once: true});
+            
+            // Hide music note after 10 seconds but keep music playing
+            setTimeout(() => {
+                document.querySelector('.music-note').style.opacity = '0.3';
+                document.querySelector('.music-note').style.transform = 'scale(0.8)';
+            }, 10000);
+        });
+    </script>
+</body>
+</html>
